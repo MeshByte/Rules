@@ -7,3 +7,6 @@ DOMAIN-SUFFIX,com.hihonor.android.UEInfoCheck
 DOMAIN-SUFFIX,com.huawei.regservice
 DOMAIN-SUFFIX,com.huawei.android.AutoRegSms
 DOMAIN-SUFFIX,com.huawei.android.UEInfoCheck
+
+# DOMAIN-SUFFIX
+DOMAIN-SUFFIX,hihonorcdn.com
